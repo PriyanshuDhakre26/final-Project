@@ -1,0 +1,243 @@
+Selected out-of-process host.
+
+                  %%%%%%
+                 %%%%%%
+            @   %%%%%%    @
+          @@   %%%%%%      @@
+       @@@    %%%%%%%%%%%    @@@
+     @@      %%%%%%%%%%        @@
+       @@         %%%%       @@
+         @@      %%%       @@
+           @@    %%      @@
+                %%
+                %
+
+
+Azure Functions Core Tools
+Core Tools Version:       4.1.0+7ff2567e43c1ae7471cea7394452c1447661e175 (64-bit)
+Function Runtime Version: 4.1040.300.25317
+
+[2025-08-29T14:18:42.531Z] Building host: version spec: , startup suppressed: 'False', configuration suppressed: 'False', startup operation id: 'da57f6b6-e063-4663-921c-2e68ec9c4af2'
+[2025-08-29T14:18:42.541Z] Reading host configuration file 'C:\final project\online-store-backend\host.json'
+[2025-08-29T14:18:42.542Z] Host configuration file read:
+[2025-08-29T14:18:42.543Z] {
+[2025-08-29T14:18:42.543Z]   "version": "2.0",
+[2025-08-29T14:18:42.543Z]   "logging": {
+[2025-08-29T14:18:42.544Z]     "applicationInsights": {
+[2025-08-29T14:18:42.544Z]       "samplingSettings": {
+[2025-08-29T14:18:42.544Z]         "isEnabled": true,
+[2025-08-29T14:18:42.544Z]         "excludedTypes": "Request"
+[2025-08-29T14:18:42.545Z]       }
+[2025-08-29T14:18:42.545Z]     }
+[2025-08-29T14:18:42.546Z]   },
+[2025-08-29T14:18:42.546Z]   "extensionBundle": {
+[2025-08-29T14:18:42.546Z]     "id": "Microsoft.Azure.Functions.ExtensionBundle",
+[2025-08-29T14:18:42.547Z]     "version": "[4.*, 5.0.0)"
+[2025-08-29T14:18:42.547Z]   }
+[2025-08-29T14:18:42.547Z] }
+[2025-08-29T14:18:42.561Z] Looking for extension bundle Microsoft.Azure.Functions.ExtensionBundle at C:\Users\Victus\.azure-functions-core-tools\Functions\ExtensionBundles\Microsoft.Azure.Functions.ExtensionBundle
+[2025-08-29T14:18:42.562Z] Applying platform release channel configuration LATEST. Bundle version 4.25.1 will be used
+[2025-08-29T14:18:42.563Z] Found a matching extension bundle at C:\Users\Victus\.azure-functions-core-tools\Functions\ExtensionBundles\Microsoft.Azure.Functions.ExtensionBundle\4.25.1
+[2025-08-29T14:18:42.592Z] Loading functions metadata
+[2025-08-29T14:18:42.595Z] Worker indexing is enabled
+[2025-08-29T14:18:42.597Z] Fetching metadata for workerRuntime: node
+[2025-08-29T14:18:42.597Z] Reading functions metadata (Worker)
+[2025-08-29T14:18:42.739Z] Worker 04c10dc3-11e7-4c44-9654-519e4bc7bb94 connecting on 127.0.0.1:58579
+[2025-08-29T14:18:44.853Z] Worker 04c10dc3-11e7-4c44-9654-519e4bc7bb94 received WorkerInitRequest
+[2025-08-29T14:18:44.908Z] Worker 04c10dc3-11e7-4c44-9654-519e4bc7bb94 received FunctionsMetadataRequest
+[2025-08-29T14:18:44.913Z] Reading functions metadata (Host)
+[2025-08-29T14:18:44.934Z] 0 functions found (Host)
+[2025-08-29T14:18:44.939Z] 0 functions loaded
+[2025-08-29T14:18:44.940Z] Looking for extension bundle Microsoft.Azure.Functions.ExtensionBundle at C:\Users\Victus\.azure-functions-core-tools\Functions\ExtensionBundles\Microsoft.Azure.Functions.ExtensionBundle
+[2025-08-29T14:18:44.941Z] Applying platform release channel configuration LATEST. Bundle version 4.25.1 will be used
+[2025-08-29T14:18:44.941Z] Found a matching extension bundle at C:\Users\Victus\.azure-functions-core-tools\Functions\ExtensionBundles\Microsoft.Azure.Functions.ExtensionBundle\4.25.1
+[2025-08-29T14:18:44.942Z] Fetching information on versions of extension bundle Microsoft.Azure.Functions.ExtensionBundle available on https://cdn.functions.azure.com/public/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/index.json
+[2025-08-29T14:18:48.692Z] Applying platform release channel configuration LATEST. Bundle version 4.25.1 will be used
+[2025-08-29T14:18:48.695Z] Skipping bundle download since it already exists at path C:\Users\Victus\.azure-functions-core-tools\Functions\ExtensionBundles\Microsoft.Azure.Functions.ExtensionBundle\4.25.1
+[2025-08-29T14:18:48.701Z] Loading extension bundle from C:\Users\Victus\.azure-functions-core-tools\Functions\ExtensionBundles\Microsoft.Azure.Functions.ExtensionBundle\4.25.1\bin
+[2025-08-29T14:18:48.703Z] Script Startup resetting load context with base path: 'C:\Users\Victus\.azure-functions-core-tools\Functions\ExtensionBundles\Microsoft.Azure.Functions.ExtensionBundle\4.25.1\bin'.
+[2025-08-29T14:18:48.715Z] Reading host configuration file 'C:\final project\online-store-backend\host.json'
+[2025-08-29T14:18:48.715Z] Host configuration file read:
+[2025-08-29T14:18:48.716Z] {
+[2025-08-29T14:18:48.716Z]   "version": "2.0",
+[2025-08-29T14:18:48.716Z]   "logging": {
+[2025-08-29T14:18:48.717Z]     "applicationInsights": {
+[2025-08-29T14:18:48.717Z]       "samplingSettings": {
+[2025-08-29T14:18:48.717Z]         "isEnabled": true,
+[2025-08-29T14:18:48.717Z]         "excludedTypes": "Request"
+[2025-08-29T14:18:48.718Z]       }
+[2025-08-29T14:18:48.718Z]     }
+[2025-08-29T14:18:48.718Z]   },
+[2025-08-29T14:18:48.719Z]   "extensionBundle": {
+[2025-08-29T14:18:48.719Z]     "id": "Microsoft.Azure.Functions.ExtensionBundle",
+[2025-08-29T14:18:48.719Z]     "version": "[4.*, 5.0.0)"
+[2025-08-29T14:18:48.719Z]   }
+[2025-08-29T14:18:48.720Z] }
+[2025-08-29T14:18:48.749Z] Starting host metrics provider.
+[2025-08-29T14:18:48.805Z] Initializing Warmup Extension.
+[2025-08-29T14:18:48.835Z] Initializing Host. OperationId: 'da57f6b6-e063-4663-921c-2e68ec9c4af2'.
+[2025-08-29T14:18:48.840Z] Host initialization: ConsecutiveErrors=0, StartupCount=1, OperationId=da57f6b6-e063-4663-921c-2e68ec9c4af2
+[2025-08-29T14:18:48.856Z] LoggerFilterOptions
+[2025-08-29T14:18:48.857Z] {
+[2025-08-29T14:18:48.857Z]   "MinLevel": "None",
+[2025-08-29T14:18:48.858Z]   "Rules": [
+[2025-08-29T14:18:48.858Z]     {
+[2025-08-29T14:18:48.858Z]       "ProviderName": null,
+[2025-08-29T14:18:48.858Z]       "CategoryName": "Microsoft.Hosting.Lifetime",
+[2025-08-29T14:18:48.859Z]       "LogLevel": "None",
+[2025-08-29T14:18:48.859Z]       "Filter": null
+[2025-08-29T14:18:48.859Z]     },
+[2025-08-29T14:18:48.859Z]     {
+[2025-08-29T14:18:48.860Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-08-29T14:18:48.860Z]       "CategoryName": null,
+[2025-08-29T14:18:48.860Z]       "LogLevel": "None",
+[2025-08-29T14:18:48.861Z]       "Filter": null
+[2025-08-29T14:18:48.862Z]     },
+[2025-08-29T14:18:48.862Z]     {
+[2025-08-29T14:18:48.862Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-08-29T14:18:48.862Z]       "CategoryName": null,
+[2025-08-29T14:18:48.863Z]       "LogLevel": null,
+[2025-08-29T14:18:48.863Z]       "Filter": "<AddFilter>b__0"
+[2025-08-29T14:18:48.863Z]     },
+[2025-08-29T14:18:48.864Z]     {
+[2025-08-29T14:18:48.864Z]       "ProviderName": null,
+[2025-08-29T14:18:48.864Z]       "CategoryName": null,
+[2025-08-29T14:18:48.864Z]       "LogLevel": null,
+[2025-08-29T14:18:48.865Z]       "Filter": "<AddFilter>b__0"
+[2025-08-29T14:18:48.865Z]     },
+[2025-08-29T14:18:48.865Z]     {
+[2025-08-29T14:18:48.866Z]       "ProviderName": null,
+[2025-08-29T14:18:48.866Z]       "CategoryName": null,
+[2025-08-29T14:18:48.866Z]       "LogLevel": null,
+[2025-08-29T14:18:48.867Z]       "Filter": "<AddFilter>b__0"
+[2025-08-29T14:18:48.867Z]     },
+[2025-08-29T14:18:48.867Z]     {
+[2025-08-29T14:18:48.868Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-08-29T14:18:48.868Z]       "CategoryName": null,
+[2025-08-29T14:18:48.868Z]       "LogLevel": "None",
+[2025-08-29T14:18:48.869Z]       "Filter": null
+[2025-08-29T14:18:48.869Z]     },
+[2025-08-29T14:18:48.869Z]     {
+[2025-08-29T14:18:48.870Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-08-29T14:18:48.870Z]       "CategoryName": null,
+[2025-08-29T14:18:48.870Z]       "LogLevel": null,
+[2025-08-29T14:18:48.871Z]       "Filter": "<AddFilter>b__0"
+[2025-08-29T14:18:48.871Z]     },
+[2025-08-29T14:18:48.871Z]     {
+[2025-08-29T14:18:48.871Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-08-29T14:18:48.872Z]       "CategoryName": null,
+[2025-08-29T14:18:48.872Z]       "LogLevel": null,
+[2025-08-29T14:18:48.872Z]       "Filter": "<AddFilter>b__0"
+[2025-08-29T14:18:48.873Z]     }
+[2025-08-29T14:18:48.873Z]   ]
+[2025-08-29T14:18:48.873Z] }
+[2025-08-29T14:18:48.874Z] LoggerFilterOptions
+[2025-08-29T14:18:48.874Z] {
+[2025-08-29T14:18:48.874Z]   "MinLevel": "None",
+[2025-08-29T14:18:48.875Z]   "Rules": [
+[2025-08-29T14:18:48.875Z]     {
+[2025-08-29T14:18:48.875Z]       "ProviderName": null,
+[2025-08-29T14:18:48.876Z]       "CategoryName": "Microsoft.Hosting.Lifetime",
+[2025-08-29T14:18:48.876Z]       "LogLevel": "None",
+[2025-08-29T14:18:48.876Z]       "Filter": null
+[2025-08-29T14:18:48.877Z]     },
+[2025-08-29T14:18:48.877Z]     {
+[2025-08-29T14:18:48.877Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-08-29T14:18:48.878Z]       "CategoryName": null,
+[2025-08-29T14:18:48.878Z]       "LogLevel": "None",
+[2025-08-29T14:18:48.878Z]       "Filter": null
+[2025-08-29T14:18:48.878Z]     },
+[2025-08-29T14:18:48.879Z]     {
+[2025-08-29T14:18:48.879Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-08-29T14:18:48.879Z]       "CategoryName": null,
+[2025-08-29T14:18:48.880Z]       "LogLevel": null,
+[2025-08-29T14:18:48.880Z]       "Filter": "<AddFilter>b__0"
+[2025-08-29T14:18:48.880Z]     },
+[2025-08-29T14:18:48.880Z]     {
+[2025-08-29T14:18:48.881Z]       "ProviderName": null,
+[2025-08-29T14:18:48.881Z]       "CategoryName": null,
+[2025-08-29T14:18:48.881Z]       "LogLevel": null,
+[2025-08-29T14:18:48.882Z]       "Filter": "<AddFilter>b__0"
+[2025-08-29T14:18:48.883Z]     },
+[2025-08-29T14:18:48.883Z]     {
+[2025-08-29T14:18:48.883Z]       "ProviderName": null,
+[2025-08-29T14:18:48.883Z]       "CategoryName": null,
+[2025-08-29T14:18:48.884Z]       "LogLevel": null,
+[2025-08-29T14:18:48.884Z]       "Filter": "<AddFilter>b__0"
+[2025-08-29T14:18:48.884Z]     },
+[2025-08-29T14:18:48.885Z]     {
+[2025-08-29T14:18:48.885Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-08-29T14:18:48.885Z]       "CategoryName": null,
+[2025-08-29T14:18:48.885Z]       "LogLevel": "None",
+[2025-08-29T14:18:48.886Z]       "Filter": null
+[2025-08-29T14:18:48.886Z]     },
+[2025-08-29T14:18:48.886Z]     {
+[2025-08-29T14:18:48.887Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2025-08-29T14:18:48.887Z]       "CategoryName": null,
+[2025-08-29T14:18:48.887Z]       "LogLevel": null,
+[2025-08-29T14:18:48.887Z]       "Filter": "<AddFilter>b__0"
+[2025-08-29T14:18:48.888Z]     },
+[2025-08-29T14:18:48.888Z]     {
+[2025-08-29T14:18:48.888Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2025-08-29T14:18:48.889Z]       "CategoryName": null,
+[2025-08-29T14:18:48.889Z]       "LogLevel": null,
+[2025-08-29T14:18:48.890Z]       "Filter": "<AddFilter>b__0"
+[2025-08-29T14:18:48.890Z]     }
+[2025-08-29T14:18:48.890Z]   ]
+[2025-08-29T14:18:48.891Z] }
+[2025-08-29T14:18:48.891Z] FunctionResultAggregatorOptions
+[2025-08-29T14:18:48.891Z] {
+[2025-08-29T14:18:48.892Z]   "BatchSize": 1000,
+[2025-08-29T14:18:48.892Z]   "FlushTimeout": "00:00:30",
+[2025-08-29T14:18:48.892Z]   "IsEnabled": true
+[2025-08-29T14:18:48.893Z] }
+[2025-08-29T14:18:48.893Z] ConcurrencyOptions
+[2025-08-29T14:18:48.893Z] {
+[2025-08-29T14:18:48.893Z]   "DynamicConcurrencyEnabled": false,
+[2025-08-29T14:18:48.894Z]   "MaximumFunctionConcurrency": 500,
+[2025-08-29T14:18:48.894Z]   "CPUThreshold": 0.8,
+[2025-08-29T14:18:48.894Z]   "SnapshotPersistenceEnabled": true
+[2025-08-29T14:18:48.895Z] }
+[2025-08-29T14:18:48.895Z] SingletonOptions
+[2025-08-29T14:18:48.895Z] {
+[2025-08-29T14:18:48.896Z]   "LockPeriod": "00:00:15",
+[2025-08-29T14:18:48.896Z]   "ListenerLockPeriod": "00:00:15",
+[2025-08-29T14:18:48.897Z]   "LockAcquisitionTimeout": "10675199.02:48:05.4775807",
+[2025-08-29T14:18:48.897Z]   "LockAcquisitionPollingInterval": "00:00:05",
+[2025-08-29T14:18:48.897Z]   "ListenerLockRecoveryPollingInterval": "00:01:00"
+[2025-08-29T14:18:48.898Z] }
+[2025-08-29T14:18:48.898Z] ScaleOptions
+[2025-08-29T14:18:48.898Z] {
+[2025-08-29T14:18:48.899Z]   "ScaleMetricsMaxAge": "00:02:00",
+[2025-08-29T14:18:48.899Z]   "ScaleMetricsSampleInterval": "00:00:10",
+[2025-08-29T14:18:48.899Z]   "MetricsPurgeEnabled": true,
+[2025-08-29T14:18:48.900Z]   "IsTargetScalingEnabled": true,
+[2025-08-29T14:18:48.900Z]   "IsRuntimeScalingEnabled": false
+[2025-08-29T14:18:48.900Z] }
+[2025-08-29T14:18:48.902Z] Starting JobHost
+[2025-08-29T14:18:48.904Z] Starting Host (HostId=laptop20vd6842-1685308695, InstanceId=194171d3-fb31-4a3c-8336-c26b4e812761, Version=4.1040.300.25317, ProcessId=6172, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=(null))
+[2025-08-29T14:18:48.908Z] Loading functions metadata
+[2025-08-29T14:18:48.908Z] Worker indexing is enabled
+[2025-08-29T14:18:48.908Z] Fetching metadata for workerRuntime: node
+[2025-08-29T14:18:48.909Z] Reading functions metadata (Worker)
+[2025-08-29T14:18:48.909Z] Reading functions metadata (Host)
+[2025-08-29T14:18:48.910Z] 0 functions found (Host)
+[2025-08-29T14:18:48.912Z] Reading functions metadata (Custom)
+[2025-08-29T14:18:48.917Z] 0 functions found (Custom)
+[2025-08-29T14:18:48.919Z] 0 functions loaded
+[2025-08-29T14:18:48.928Z] Generating 0 job function(s)
+[2025-08-29T14:18:48.937Z] No job functions found. Try making your job classes and methods public. If you're using binding extensions (e.g. Azure Storage, ServiceBus, Timers, etc.) make sure you've called the registration method for the extension(s) in your startup code (e.g. builder.AddAzureStorage(), builder.AddServiceBus(), builder.AddTimers(), etc.).
+[2025-08-29T14:18:48.942Z] HttpOptions
+[2025-08-29T14:18:48.942Z] Initializing function HTTP routes
+[2025-08-29T14:18:48.943Z] {
+[2025-08-29T14:18:48.943Z] No HTTP routes mapped
+[2025-08-29T14:18:48.944Z] 
+[2025-08-29T14:18:48.943Z]   "DynamicThrottlesEnabled": false,
+[2025-08-29T14:18:48.944Z]   "EnableChunkedRequestBinding": false,
+[2025-08-29T14:18:48.944Z]   "MaxConcurrentRequests": -1,
+[2025-08-29T14:18:48.944Z]   "MaxOutstandingRequests": -1,
+[2025-08-29T14:18:48.946Z]   "RoutePrefix": "api"
+[2025-08-29T14:18:48.946Z] }
+[2025-08-29T14:18:48.949Z] Host initialized (38ms)
+[2025-08-29T14:18:48.950Z] Host started (45ms)
+[2025-08-29T14:18:48.951Z] Job host started

@@ -1,0 +1,15 @@
+.cart-container {
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+.cart-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.cart-container li {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
