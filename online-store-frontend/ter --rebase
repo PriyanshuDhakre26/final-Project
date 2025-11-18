@@ -1,0 +1,11 @@
+* [33m9a72031[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m Update azure-pipelines.yml for Azure Pipelines
+* [33m61b95a3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m Updated App.js with correct Azure Function URLs and keys
+* [33m193c457[m Fix final SWA deployment YAML
+* [33ma8db297[m Fix SWA deploy path
+* [33m4e800ba[m Fix SWA deployment path
+* [33md8a6a63[m Fix Azure SWA deployment YAML
+* [33m8285e39[m Final working frontend connected with Azure Functions
+* [33m169f53c[m Final working version of App.js connected with Azure Functions
+* [33mb125ee5[m Final working frontend with Azure Function integration
+*   [33mc97810f[m Merge branch 'master' of https://dev.azure.com/priyanshudhakre3/online-store-frontend/_git/online-store-frontend
+[32m|[m[33m\[m  

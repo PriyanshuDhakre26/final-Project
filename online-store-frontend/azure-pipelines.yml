@@ -1,0 +1,27 @@
+trigger:
+  - master
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+
+  # Install Node.js
+  - task: NodeTool@0
+    inputs:
+      versionSpec: '18.x'
+    displayName: 'Install Node.js'
+
+  # Build React App
+  - script: |
+      npm install
+      npm run build
+    displayName: 'Build React App'
+
+  # Deploy to Azure Static Web App
+  - task: AzureStaticWebApp@0
+    inputs:
+      app_location: '/'
+      output_location: 'build'
+      azure_static_web_apps_api_token: '$(deployment_token)'
+    displayName: 'Deploy to Azure Static Web App'
